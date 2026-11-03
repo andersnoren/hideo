@@ -25,4 +25,4 @@ Do you want to support the continued development of Hideo? You can send me a Pay
 
 ## Resources
 - [About Hideo](https://andersnoren.se/teman/hideo-wordpress-theme/)
-- [Hideo demo site](https://andersnoren.se/themes/hideo/)
+- [Hideo demo site](https://hideo.andersnoren.se)

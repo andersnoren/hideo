@@ -3,10 +3,17 @@ Contributors: Anlino
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=anders%40andersnoren%2ese&lc=US&item_name=Free%20WordPress%20Themes%20from%20Anders%20Noren&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
 Requires at least: 6.3
 Requires PHP: 7.4
-Tested up to: 6.5
+Tested up to: 7.1
 Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+A clean portfolio and blog theme with bold headings and subdued colors.
+
+
+== Description ==
+
+Hideo is a clean portfolio and blog theme with bold headings and subdued colors. It comes with 7 different theme styles and over 20 block patterns. Demo: https://hideo.andersnoren.se
 
 
 == Installation ==
@@ -14,6 +21,21 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 1. Make sure you're running WordPress 6.3 or later.
 2. Upload the theme.
 3. Activate the theme.
+
+
+== Frequently Asked Questions ==
+
+= Where can I get support? =
+Post your question in the Hideo support forum on WordPress.org: https://wordpress.org/support/theme/hideo/
+
+= Where can I request a feature or report a bug? =
+Open an issue in the Hideo GitHub repository: https://github.com/andersnoren/hideo
+
+
+== Copyright ==
+
+Hideo WordPress Theme, Copyright 2023-2026 Anders Norén
+Hideo is distributed under the terms of the GNU GPL.
 
 
 == Licenses ==
@@ -34,7 +56,7 @@ Source: https://github.com/marcologous/Open-Sauce-Fonts
 Images in /assets/images/ by Anders Norén 
 License: Public Domain
 
-=== Images in screenshot.jpg ===
+Images in screenshot.png:
 
 Bottom right
 Author: Marina Koleva
@@ -56,7 +78,16 @@ Author: Marina Koleva
 License: CC0, https://creativecommons.org/public-domain/cc0/
 Source: https://wordpress.org/photos/photo/654642d52f/
 
+
 == Changelog ==
+
+Version 1.0.6 (2026-11-03)
+-------------------------
+- Tested with WordPress 7.1.
+- Bumped the copyright year in the footer to 2026.
+- Updated the demo URL.
+- Added the Requires at least header to style.css.
+- Added Description, FAQ, Copyright and Upgrade Notice sections to the readme, and corrected the screenshot file name in the image credits.
 
 Version 1.0.5 (2024-05-03)
 -------------------------
@@ -87,3 +118,9 @@ Version 1.0.1 (2023-11-05)
 
 Version 1.0.0 (2023-10-27)
 -------------------------
+
+
+== Upgrade Notice ==
+
+= 1.0.6 =
+Tested with WordPress 7.1.
