@@ -1,5 +1,14 @@
 # Hideo
 
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/hideo?label=WordPress.org)](https://wordpress.org/themes/hideo/)
+[![Active installs](https://img.shields.io/wordpress/theme/installs/hideo)](https://wordpress.org/themes/hideo/)
+[![Rating](https://img.shields.io/wordpress/theme/rating/hideo)](https://wordpress.org/support/theme/hideo/reviews/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![WordPress 6.3+](https://img.shields.io/badge/WordPress-6.3%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![Demo](https://img.shields.io/badge/demo-hideo.andersnoren.se-1f1f1f)](https://hideo.andersnoren.se)
+[![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=hideo)
+
 Hideo is a clean portfolio and blog theme with bold headings and subdued colors. It comes with 7 different theme styles and more than 20 block patterns.
 
 ![Hideo](https://github.com/andersnoren/hideo/blob/main/screenshot.png)
@@ -7,7 +16,7 @@ Hideo is a clean portfolio and blog theme with bold headings and subdued colors.
 You can download the latest stable release of Hideo [from WordPress.org](https://wordpress.org/themes/hideo/).
 
 ## Installing Hideo
-1. Download the latest stable version of Hideo through the link above, unzip it and upload the theme folder to `wp-content/themes/` in your WordPress installation. You can also install it through Themes → Add New in your WordPress installation.
+1. In your WordPress installation, go to Appearance → Themes → Add Theme and search for “Hideo”. You can also download it from [WordPress.org](https://wordpress.org/themes/hideo/), unzip it and upload the theme folder to `wp-content/themes/`.
 2. Activate the theme.
 
 ## Contributing
